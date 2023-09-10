@@ -25,6 +25,7 @@ pincode (getal)
 functie (’bestuur’, ‘administratief medewerker’, ‘overig’)
 dag van de week (getal, 0=maandag, 6=zondag)
 tijd van de dag in uren (getal, 0-23)
+
 ----
 Schrijf een script voor de smart-kluis:
 
