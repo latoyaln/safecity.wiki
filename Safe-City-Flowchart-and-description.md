@@ -14,6 +14,7 @@ de functie van de persoon (de persoon moet namelijk zijn badge scannen)
 dag van de week (getal, maandag = 0, zondag = 6)
 huidige tijd (in uren)
 De eisen zijn ook verwerkt in onderstaande flowchart:
+
 ![safecity flowchart](https://github.com/latoyaln/safecity/assets/76912011/baac47c7-d82a-4acf-bd85-a38e3f980f5c)
 ----
 De inlogpoging wordt meegegeven met commandline argumenten:
